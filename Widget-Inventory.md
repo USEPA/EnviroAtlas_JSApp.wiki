@@ -8,7 +8,7 @@ This is designed to track widgets that are, have been, or might be, used in the 
 | AddWebMapData | 1.3 | Community? | Temporarily removed, plan on using for "featured layers" - newer version available? |
 | AttributeTable | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | Lightly customized |
 | BoundaryLayer | 1.3 | Community/Custom | Heavily customized version of LocalLayer Widget for Boundary data |
-| CommunityDisplay | 1.3 | Custom | Custom widget for selecting EnviroAtlas community |
+| CommunityDisplay | 1.3 | Custom | Custom onscreen widget for displaying the name of the selected community |
 | Coordinate | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS - Is there an enhanced version equivalent to fancy Flex widget? |
 | Demo | 1.3 | ? | Custom widget for highlighting application features. |
 | DisplayLayerAddFailure | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom widget for handling unavailable services |
@@ -21,5 +21,27 @@ This is designed to track widgets that are, have been, or might be, used in the 
 | ECAT | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom EnviroAtlas Change Analysis Tool |
 | eDraw | 1.3 | ? | Community draw widget? Compare to new core widget. |
 | ElevationProfile | 1.3 | ? | Update? |
-| ExtentNavigate | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Previous/Next Extent. |
-| FullScreen | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Full Screen. | 
+| ExtentNavigate | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
+| FullScreen | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS | 
+| HomeButton | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS | 
+| HucNavigation | 1.3 | Community | Customized |
+| LayerList | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Customized |
+| Legend | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Lightly customized |
+| LocalLayer | 1.3 | Community | Heavily customized |
+| Measurement | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS, currently unused, using eDraw instead. |
+| MyLocation | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
+| OverviewMap | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
+| PeopleAndBuiltSpaces | 1.3 | Community/Custom | Heavily customized version of LocalLayer Widget for Demographic data |
+| Print | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
+| Raindrop | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Customized |
+| SaveSession | 1.3 | ? | Heavily Customized |
+| Scalebar| 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
+| Search | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
+| SelectCommunity| 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | Custom widget for selecting EnviroAtlas community |
+| SimpleSearchFilter | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom widget for finding layers |
+| Splash | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Customized | 
+| Swipe| 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS currently unused |
+| SynchronizeMap | 1.3 | ? | currently Unused |
+| TimeSeriesViewer | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | For now simple link to time series application - to be replaced by full timeseries integration? |
+| TimeSlider | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS currently unused |
+| ZoomSlider| 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
