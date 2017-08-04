@@ -11,8 +11,15 @@ This is designed to track widgets that are, have been, or might be, used in the 
 | CommunityDisplay | 1.3 | Custom | Custom widget for selecting EnviroAtlas community |
 | Coordinate | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS - Is there an enhanced version equivalent to fancy Flex widget? |
 | Demo | 1.3 | ? | Custom widget for highlighting application features. |
-| DisplayLayerAddFailure | 1.3 | ? | Custom widget for handling unavailable services |
+| DisplayLayerAddFailure | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom widget for handling unavailable services |
 | Drawer | 1.3 | ? | Widget for organizing on-screen widgets. Used for Analytical Tools | 
 | DrawerAddDataTools | 1.3 | ? | Widget for organizing on-screen widgets. | 
 | DrawerMappingTools | 1.3 | ? | Widget for organizing on-screen widgets. | 
-| DynamicSymbology | 1.3 | ? | Custom widget for implementing DynamicSymbolocy/SmartMapping |
+| DynamicSymbology | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom widget for Dynamic Symbology/SmartMapping |
+| eBasemapGallery | 1.3 | [RScheitlin](https://geonet.esri.com/thread/119278-roberts-custom-wab-widgets)| Fancier version of core widget. Update? |
+| eBookmark | 1.3 | [RScheitlin](https://geonet.esri.com/thread/119278-roberts-custom-wab-widgets) | Fancier version of core widget. Update? |
+| ECAT | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom EnviroAtlas Change Analysis Tool |
+| eDraw | 1.3 | ? | Community draw widget? Compare to new core widget. |
+| ElevationProfile | 1.3 | ? | Update? |
+| ExtentNavigate | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Previous/Next Extent. |
+| FullScreen | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Full Screen. | 
