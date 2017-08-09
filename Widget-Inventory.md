@@ -35,13 +35,13 @@ This is designed to track widgets that are, have been, or might be, used in the 
 | Print | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
 | Raindrop | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Customized |
 | SaveSession | 1.3 | ? | Heavily Customized |
-| Scalebar| 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
-| Search | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
+| Scalebar| 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
+| Search | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
 | SelectCommunity| 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | Custom widget for selecting EnviroAtlas community |
 | SimpleSearchFilter | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom widget for finding layers |
 | Splash | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Customized | 
-| Swipe| 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS currently unused |
+| Swipe| 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS currently unused |
 | SynchronizeMap | 1.3 | ? | currently Unused |
 | TimeSeriesViewer | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | For now simple link to time series application - to be replaced by full timeseries integration? |
-| TimeSlider | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS currently unused |
-| ZoomSlider| 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
+| TimeSlider | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS currently unused |
+| ZoomSlider| 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
