@@ -23,16 +23,16 @@ This is designed to track widgets that are, have been, or might be, used in the 
 | ElevationProfile | 1.3 | ? | Update? |
 | ExtentNavigate | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
 | FullScreen | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS | 
-| HomeButton | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS | 
+| HomeButton | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS | 
 | HucNavigation | 1.3 | Community | Customized |
 | LayerList | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Customized |
 | Legend | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Lightly customized |
 | LocalLayer | 1.3 | Community | Heavily customized |
 | Measurement | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS, currently unused, using eDraw instead. |
-| MyLocation | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
+| MyLocation | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
 | OverviewMap | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
 | PeopleAndBuiltSpaces | 1.3 | Community/Custom | Heavily customized version of LocalLayer Widget for Demographic data |
-| Print | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
+| Print | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
 | Raindrop | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Customized |
 | SaveSession | 1.3 | ? | Heavily Customized |
 | Scalebar| 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
