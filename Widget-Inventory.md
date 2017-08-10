@@ -37,7 +37,9 @@ This is designed to track widgets that are, have been, or might be, used in the 
 | SaveSession | 1.3 | ? | Heavily Customized |
 | Scalebar| 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
 | Search | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
+| Select | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
 | SelectCommunity| 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | Custom widget for selecting EnviroAtlas community |
+| Share | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
 | SimpleSearchFilter | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom widget for finding layers |
 | Splash | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Customized | 
 | Swipe| 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS currently unused |
