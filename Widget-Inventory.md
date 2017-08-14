@@ -9,7 +9,7 @@ This is designed to track widgets that are, have been, or might be, used in the 
 | AttributeTable | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | Lightly customized |
 | BoundaryLayer | 1.3 | [Community](https://github.com/cmndrbensisko/LocalLayer) | Heavily customized version of LocalLayer Widget for Boundary data |
 | CommunityDisplay | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom onscreen widget for displaying the name of the selected community |
-| Coordinate | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS - Is there an enhanced version equivalent to fancy Flex widget? |
+| Coordinate | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS - New core CoordinateConversion widget available, but probably unnecessary. |
 | Demo | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom widget for highlighting application features. |
 | DisplayLayerAddFailure | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom widget for handling unavailable services |
 | Drawer | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Widget for organizing on-screen widgets. Used for Analytical Tools | 
