@@ -10,11 +10,11 @@ This is designed to track widgets that are, have been, or might be, used in the 
 | BoundaryLayer | 1.3 | Community/Custom | Heavily customized version of LocalLayer Widget for Boundary data |
 | CommunityDisplay | 1.3 | Custom | Custom onscreen widget for displaying the name of the selected community |
 | Coordinate | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS - Is there an enhanced version equivalent to fancy Flex widget? |
-| Demo | 1.3 | ? | Custom widget for highlighting application features. |
+| Demo | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom widget for highlighting application features. |
 | DisplayLayerAddFailure | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom widget for handling unavailable services |
 | Drawer | 1.3 | ? | Widget for organizing on-screen widgets. Used for Analytical Tools | 
-| DrawerAddDataTools | 1.3 | ? | Widget for organizing on-screen widgets. | 
-| DrawerMappingTools | 1.3 | ? | Widget for organizing on-screen widgets. | 
+| DrawerAddDataTools | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Widget for organizing on-screen widgets. | 
+| DrawerMappingTools | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Widget for organizing on-screen widgets. | 
 | DynamicSymbology | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom widget for Dynamic Symbology/SmartMapping |
 | eBasemapGallery | 1.3 | [RScheitlin](https://geonet.esri.com/thread/119278-roberts-custom-wab-widgets)| Fancier version of core widget. Update? |
 | eBookmark | 1.3 | [RScheitlin](https://geonet.esri.com/thread/119278-roberts-custom-wab-widgets) | Fancier version of core widget. Update? |
