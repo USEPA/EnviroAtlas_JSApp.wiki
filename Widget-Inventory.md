@@ -5,7 +5,7 @@ This is designed to track widgets that are, have been, or might be, used in the 
 | AddData | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | Customized, needs to be updated |
 | Addfile | 1.3 | ? | Consolidated into core AddData Widget. Remove? |
 | AddService | 1.3 | Commmunity? | Consolidated into core AddData Widget. Remove? | 
-| AddWebMapData | 1.3 | Community? | Temporarily removed, plan on using for "featured layers" - newer version available? |
+| AddWebMapData | 1.2 | [Community](https://github.com/softwhere/ChangeWebMap-Widget) | Temporarily removed, plan on using for "featured layers" - no active community development in 2 years. |
 | AttributeTable | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | Lightly customized |
 | BoundaryLayer | 1.3 | Community/Custom | Heavily customized version of LocalLayer Widget for Boundary data |
 | CommunityDisplay | 1.3 | Custom | Custom onscreen widget for displaying the name of the selected community |
