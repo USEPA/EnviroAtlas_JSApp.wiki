@@ -20,7 +20,7 @@ This is designed to track widgets that are, have been, or might be, used in the 
 | eBookmark | 2.3 | [RScheitlin](https://geonet.esri.com/thread/119278-roberts-custom-wab-widgets) | Fancier version of core widget. Update? |
 | ECAT | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom EnviroAtlas Change Analysis Tool |
 | eDraw | 2.1 | [Community](https://geonet.esri.com/message/460135-edraw-widget) | Community, uncustomized. |
-| ElevationProfile | 1.3 | [RScheitlin](https://geonet.esri.com/thread/119278-roberts-custom-wab-widgets) | Update? |
+| ElevationProfile | 2.5 | [RScheitlin](https://geonet.esri.com/thread/119278-roberts-custom-wab-widgets) | Update? |
 | ExtentNavigate | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
 | FullScreen | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS | 
 | HomeButton | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS | 
