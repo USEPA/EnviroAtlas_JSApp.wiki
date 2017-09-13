@@ -33,7 +33,7 @@ This is designed to track widgets that are, have been, or might be, used in the 
 | OverviewMap | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
 | PeopleAndBuiltSpaces | 1.3 | [Community](https://github.com/cmndrbensisko/LocalLayer) | Heavily customized version of LocalLayer Widget for Demographic data |
 | Print | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
-| Raindrop | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Customized |
+| Raindrop | 1.3/2.5 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | EnviroAtlas Widget using EPA Waters API |
 | SaveSession | 1.3 | [Community](https://github.com/softwhere/SaveSession-Widget) | Heavily Customized |
 | Scalebar| 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
 | Search | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
