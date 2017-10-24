@@ -42,8 +42,8 @@ This is designed to track widgets that are, have been, or might be, used in the 
 | Share | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
 | SimpleSearchFilter | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom widget for finding layers |
 | Splash | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Customized | 
-| Swipe| 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS currently unused |
+| Swipe| 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS slightly customized |
 | SynchronizeMap | 1.3 | ? | currently Unused |
 | TimeSeriesViewer | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | For now simple link to time series application - to be replaced by full timeseries integration? |
-| TimeSlider | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS currently unused |
+| TimeSlider | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
 | ZoomSlider| 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
