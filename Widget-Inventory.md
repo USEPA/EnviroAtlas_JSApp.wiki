@@ -25,7 +25,7 @@ This is designed to track widgets that are, have been, or might be, used in the 
 | GoogleAnalytics | 2.5 | [Community](https://github.com/hhkaos/esri-wab-widget-google-analytics) | Community |
 | HomeButton | 2.11 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS | 
 | HucNavigation | 2.5 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom EnviroAtlas Widget |
-| LayerList | 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Customized |
+| LayerList | 2.11 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Customized |
 | Legend | 2.11 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Lightly customized |
 | LocalLayer | 1.3 | [Community](https://github.com/cmndrbensisko/LocalLayer) | Heavily customized - version 2.2 available |
 | MyLocation | 2.11 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
