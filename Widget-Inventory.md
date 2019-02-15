@@ -35,8 +35,8 @@ This is designed to track widgets that are, have been, or might be, used in the 
 | Raindrop | 1.3/2.5 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | EnviroAtlas Widget using EPA Waters API |
 | SaveSession | 1.3 | [Community](https://github.com/softwhere/SaveSession-Widget) | Heavily Customized |
 | Scalebar| 2.11 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
-| Search | 2.11 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
-| Select | 2.11 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
+| Search | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS |
+| Select | 2.5 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS, currently unused |
 | SelectCommunity| 1.3 | [Core](https://developers.arcgis.com/web-appbuilder/) | Custom widget for selecting EnviroAtlas community |
 | SimpleSearchFilter | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom widget for finding layers |
 | Splash | 2.11 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS Customized | 
