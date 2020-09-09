@@ -2,12 +2,12 @@ This is designed to track widgets that are, have been, or might be, used in the 
 
 | Widget Name | Version | Source | Notes |
 | --- | --- | --- | --- |
-| AddData | 2.11 | [Core](https://developers.arcgis.com/web-appbuilder/) | Customized, needs to be updated |
+| AddData | 2.17 | [Core](https://developers.arcgis.com/web-appbuilder/) | Customized, needs to be updated |
 | AddWebMapData | 1.3 | [Community](https://github.com/softwhere/ChangeWebMap-Widget) | Utilized as "Featured Collections" widget - customized from source that no longer seems supported. |
-| AttributeTable | 2.11 | [Core](https://developers.arcgis.com/web-appbuilder/) | Lightly customized |
+| AttributeTable | 2.17 | [Core](https://developers.arcgis.com/web-appbuilder/) | Lightly customized |
 | BoundaryLayer | 1.3 | [Community](https://github.com/cmndrbensisko/LocalLayer) | Heavily customized version of LocalLayer Widget for Boundary data |
 | CommunityDisplay | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom onscreen widget for displaying the name of the selected community |
-| Coordinate | 2.11 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS - New core CoordinateConversion widget available, but probably unnecessary. |
+| Coordinate | 2.17 | [Core](https://developers.arcgis.com/web-appbuilder/) | COTS - New core CoordinateConversion widget available, but probably unnecessary. |
 | Demo | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom widget for highlighting application features. |
 | DemographicLayers | 1.3 | [EJScreen](https://github.com/USEPA/AddDemographicLayers-widget-js) | Custom widget from EJScreen team. |
 | DisplayLayerAddFailure | 1.3 | [EnviroAtlas](https://github.com/USEPA/EnviroAtlas_JSApp) | Custom widget for handling unavailable services |
