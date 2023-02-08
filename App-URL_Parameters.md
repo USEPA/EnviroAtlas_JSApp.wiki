@@ -12,7 +12,7 @@ EnviroAtlas has both built-in and custom URL parameter options available to modi
 
 ### EnviroAtlas Layers
 #### Layers
-https://enviroatlas.epa.gov/enviroatlas/interactivemap/?eaLayer=eaLyrNum_98 uses eaID in https://raw.githubusercontent.com/USEPA/EnviroAtlas_JSApp/master/widgets/SimpleSearchFilter/config_layer.json
+https://enviroatlas.epa.gov/enviroatlas/interactivemap/?eaLayer=eaLyrNum_98 uses eaID in https://raw.githubusercontent.com/USEPA/EnviroAtlas_JSApp/Production_217/scripts/config_layer.json
 
 #### Communities
 
