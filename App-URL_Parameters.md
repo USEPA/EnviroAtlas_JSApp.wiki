@@ -1,12 +1,12 @@
 # Using URL parameters
 
-EnviroAtlas has both built-in and custom URL parameter options available to modify the application. Information on using [built-in URL parameters] (https://doc.arcgis.com/en/web-appbuilder/latest/manage-apps/app-url-parameters.htm) is available in the ArcGIS Web AppBuilder documentation. Customized EnviroAtlas URL parameter options and examples are listed below.
+EnviroAtlas has both built-in and custom URL parameter options available to modify the application. Information on using [built-in URL parameters](https://doc.arcgis.com/en/web-appbuilder/latest/manage-apps/app-url-parameters.htm) is available in the ArcGIS Web AppBuilder documentation. Customized EnviroAtlas URL parameter options and examples are listed below.
 
 ***
 
 ### Feature Collections
 
-
+    https://enviroatlas.epa.gov/enviroatlas/interactivemap/?featuredcollection=641cc21b65e842e5b6d232092948a74c
 
 ***
 
