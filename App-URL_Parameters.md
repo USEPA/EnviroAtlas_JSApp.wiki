@@ -1,0 +1,27 @@
+# Using URL parameters
+
+EnviroAtlas has both built-in and custom URL parameter options available to modify the application. Information on using [built-in URL parameters] (https://doc.arcgis.com/en/web-appbuilder/latest/manage-apps/app-url-parameters.htm) is available in the ArcGIS Web AppBuilder documentation. Customized EnviroAtlas URL parameter options and examples are listed below.
+
+***
+
+### Feature Collections
+
+
+
+***
+
+### EnviroAtlas Layers
+#### Layers
+#### Communities
+
+***
+
+### Census Demographic Layers 
+
+    https://enviroatlas.epa.gov/enviroatlas/interactivemap/?demogSource=census2018acs&demogCategory=Geography&demogVariable=AREALAND
+
+***
+
+### Climate Time Series
+
+    https://enviroatlas.epa.gov/enviroatlas/interactivemap/?climateTimeSeries=Hist_Fall_Precip
