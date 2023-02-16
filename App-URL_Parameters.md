@@ -16,7 +16,7 @@ https://enviroatlas.epa.gov/enviroatlas/interactivemap/?eaLayer=eaLyrNum_98 uses
 
 #### Communities
 
-    https://awseastaging.epa.gov/EnviroAtlas_WAB/?eaCommunity=ATX
+    https://enviroatlas.epa.gov/enviroatlas/interactivemap/?eaCommunity=ATX
 
 ***
 
